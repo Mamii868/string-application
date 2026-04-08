@@ -17,5 +17,17 @@ public class VariableApp {
 
         String niceSaying = "The weather today is pretty nice";
         System.out.println(niceSaying);
+
+        short daysInWeek = 7;
+        System.out.println("There are " + daysInWeek + " Days in the week");
+
+        double coffeePrice = 7.25;
+        System.out.println("Coffee costs $" + coffeePrice + " now?!");
+
+        char favoriteLetter = 'm';
+        System.out.println("My favorite letter is " + favoriteLetter);
+
+        boolean isRaining = false;
+        System.out.println("it is currently" + (!isRaining ? " NOT": " ") + " Raining.");
     }
 }
